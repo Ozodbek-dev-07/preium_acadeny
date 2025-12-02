@@ -1,0 +1,596 @@
+<!DOCTYPE html>
+<html lang="uz">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Premium IT Academy - Elite Ta'lim Platformasi</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Animated Background Particles -->
+    <div class="particles-bg" id="particles"></div>
+
+    <!-- Premium Navbar -->
+    <nav class="premium-nav">
+        <div class="container">
+            <div class="nav-content">
+                <div class="logo premium-logo">
+                    <div class="logo-icon">
+                        <span class="icon-ring"></span>
+                        <span class="icon-text">
+                            <img src="images/PR ACAD.jpg" width="50px"
+                                style="border-radius: 100%; justify-content: center; " alt="logo">
+                        </span>
+                    </div>
+                    <div class="logo-text">
+                        <span class="logo-main">PREMIUM</span>
+                        <span class="logo-sub">PREMIUM Academy</span>
+                    </div>
+                </div>
+
+                <ul class="nav-links">
+                    <li><a href="#home" class="nav-link active" data-i18n="nav.home">Bosh sahifa</a></li>
+                    <li><a href="#features" class="nav-link" data-i18n="nav.features">Imkoniyatlar</a></li>
+                    <li><a href="#courses" class="nav-link" data-i18n="nav.courses">Elite Kurslar</a></li>
+                    <li><a href="#mentors" class="nav-link" data-i18n="nav.mentors">Mentorlar</a></li>
+                    <li><a href="#pricing" class="nav-link" data-i18n="nav.pricing">Narxlar</a></li>
+                </ul>
+
+                <div class="nav-right">
+                    <button class="theme-toggle" id="themeToggle">
+                        <span class="theme-icon">🌙</span>
+                    </button>
+                    <!-- Language selector order: uz, en, ru -->
+                    <select class="lang-selector premium-select" aria-label="Language selector">
+                        <option value="uz">O'Z</option>
+                        <option value="en">EN</option>
+                        <option value="ru">RU</option>
+                    </select>
+
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="premium-hero" id="home">
+        <div class="container">
+            <div class="hero-grid">
+                <div class="hero-content">
+                    <div class="premium-badge">
+                        <span class="badge-icon">⭐</span>
+                        <span data-i18n="hero.badge">PREMIUM EKSKLYUZIV</span>
+                    </div>
+                    <h1 class="hero-title">
+                        <span class="title-line" data-i18n="hero.title1">Kelajakni</span>
+                        <span class="title-line gradient-text" data-i18n="hero.title2">Bugun Yarating</span>
+                    </h1>
+                    <p class="hero-description" data-i18n="hero.description">
+                        Elite mentorlar bilan shaxsiy ta'lim. Real loyihalar. Premium sertifikatlar.
+                        Sizning IT karyerangiz uchun eng yaxshi yo'l.
+                    </p>
+                    <div class="hero-stats">
+                        <div class="stat-box">
+                            <div class="stat-number" data-target="10000">0</div>
+                            <div class="stat-label" data-i18n="hero.stat1">Premium O'quvchilar</div>
+                        </div>
+                        <div class="stat-box">
+                            <div class="stat-number" data-target="98">0</div>
+                            <div class="stat-label" data-i18n="hero.stat2">Ishga joylashish %</div>
+                        </div>
+                        <div class="stat-box">
+                            <div class="stat-number" data-target="50">0</div>
+                            <div class="stat-label" data-i18n="hero.stat3">Elite Mentorlar</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="visual-card main-card">
+                    <div class="card-glow"></div>
+                    <div class="card-content">
+                        <div class="coding-animation">
+                            <div class="code-line"></div>
+                            <div class="code-line"></div>
+                            <div class="code-line"></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="floating-element elem-1">💎</div>
+                <div class="floating-element elem-2">🚀</div>
+                <div class="floating-element elem-3">⚡</div>
+            </div>
+        </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features-section" id="features">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label" data-i18n="features.label">NIMA UCHUN PREMIUM?</span>
+                <h2 class="section-title"><span data-i18n="features.title1">Elite Ta'lim</span> <span
+                        class="gradient-text" data-i18n="features.title2">Platformasi</span></h2>
+                <p class="section-desc" data-i18n="features.desc">Eng yuqori sifatli ta'lim va professional o'sish
+                    imkoniyatlari</p>
+            </div>
+
+            <div class="features-grid">
+                <div class="feature-card card-animate">
+                    <div class="feature-icon icon-1">
+                        <span>🎯</span>
+                    </div>
+                    <h3 data-i18n="features.feature1.title">Shaxsiy Mentor</h3>
+                    <p data-i18n="features.feature1.desc">Har bir o'quvchiga alohida mentor. Sizning muvaffaqiyatingiz
+                        bizning maqsadimiz.</p>
+                    <button class="feature-btn" data-i18n="features.btn">Batafsil →</button>
+                </div>
+
+                <div class="feature-card card-animate">
+                    <div class="feature-icon icon-2">
+                        <span>💼</span>
+                    </div>
+                    <h3 data-i18n="features.feature2.title">Real Loyihalar</h3>
+                    <p data-i18n="features.feature2.desc">Top kompaniyalar bilan hamkorlikda haqiqiy loyihalar ustida
+                        ishlash imkoniyati.</p>
+                    <button class="feature-btn" data-i18n="features.btn">Batafsil →</button>
+                </div>
+
+                <div class="feature-card card-animate">
+                    <div class="feature-icon icon-3">
+                        <span>🏆</span>
+                    </div>
+                    <h3 data-i18n="features.feature3.title">Premium Sertifikat</h3>
+                    <p data-i18n="features.feature3.desc">Xalqaro tan olingan sertifikatlar va kafolatlangan ishga
+                        joylashish.</p>
+                    <button class="feature-btn" data-i18n="features.btn">Batafsil →</button>
+                </div>
+
+                <div class="feature-card card-animate">
+                    <div class="feature-icon icon-4">
+                        <span>🌐</span>
+                    </div>
+                    <h3 data-i18n="features.feature4.title">Global Networking</h3>
+                    <p data-i18n="features.feature4.desc">Dunyo bo'ylab IT mutaxassislar jamoasiga qo'shiling va o'z
+                        tarmoqingizni kengaytiring.</p>
+                    <button class="feature-btn" data-i18n="features.btn">Batafsil →</button>
+                </div>
+
+                <div class="feature-card card-animate">
+                    <div class="feature-icon icon-5">
+                        <span>⚡</span>
+                    </div>
+                    <h3 data-i18n="features.feature5.title">24/7 Support</h3>
+                    <p data-i18n="features.feature5.desc">Doimo sizning savollaringizga javob berishga tayyor
+                        professional jamoa.</p>
+                    <button class="feature-btn" data-i18n="features.btn">Batafsil →</button>
+                </div>
+
+                <div class="feature-card card-animate">
+                    <div class="feature-icon icon-6">
+                        <span>📈</span>
+                    </div>
+                    <h3 data-i18n="features.feature6.title">Karyera Markazi</h3>
+                    <p data-i18n="features.feature6.desc">Resume yozish, intervyu tayyorlash va ish topishda to'liq
+                        qo'llab-quvvatlash.</p>
+                    <button class="feature-btn" data-i18n="features.btn">Batafsil →</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Courses Section -->
+    <section class="courses-section" id="courses">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label" data-i18n="courses.label">ELITE DASTURLAR</span>
+                <h2 class="section-title"><span data-i18n="courses.title1">Premium</span> <span class="gradient-text"
+                        data-i18n="courses.title2">Kurslar</span></h2>
+                <p class="section-desc" data-i18n="courses.desc">Eng so'nggi texnologiyalar va amaliy tajriba</p>
+            </div>
+
+            <div class="courses-filter">
+                <button class="filter-btn active" data-filter="all" data-i18n="courses.filter.all">Hammasi</button>
+                <button class="filter-btn" data-filter="development">Tillar</button>
+                <button class="filter-btn" data-filter="design">Design</button>
+                <button class="filter-btn" data-filter="business">Business</button>
+            </div>
+
+            <div class="courses-grid">
+                <div class="course-card premium-card" data-category="development">
+                    <div class="course-badge">🔥 <span data-i18n="courses.course1.badge">ПОПУЛЯР</span></div>
+                    <div class="course-image">
+                        <div class="course-overlay"></div>
+                        <span class="course-emoji">
+                            <img src="images/inlish photos.jpg" alt="Inglish">
+                        </span>
+                    </div>
+                    <div class="course-content">
+                        <div class="course-meta">
+                            <span class="course-level">Elite</span>
+                            <span class="course-duration">8 <span data-i18n="courses.months">oy</span></span>
+                        </div>
+                        <h3>Ingliz tili</h3>
+                        <p data-i18n="courses.course1.desc">IELTS,CEFR,English MEdicine, Business Spaking</p>
+                        <div class="course-features">
+                        </div>
+                        <div class="course-footer">
+                            <div class="course-price">
+                                <span class="price-old">600000</span>
+                                <span class="price-new">350000</span>
+                            </div>
+                            <button class="btn-premium" data-course="fullstack" data-i18n="courses.enrollBtn">Yozilish
+                                →</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="course-card premium-card" data-category="design">
+                    <div class="course-badge">⭐ <span data-i18n="courses.course2.badge">YANGI</span></div>
+                    <div class="course-image">
+                        <div class="course-overlay"></div>
+                        <span class="course-emoji">🎨</span>
+                    </div>
+                    <div class="course-content">
+                        <div class="course-meta">
+                            <span class="course-level">Elite</span>
+                            <span class="course-duration">6 <span data-i18n="courses.months">oy</span></span>
+                        </div>
+                        <h3>UX/UI Design Masterclass</h3>
+                        <p data-i18n="courses.course2.desc">Figma, Adobe XD va zamonaviy dizayn prinsiplari bilan
+                            professional dizayner bo'ling.</p>
+                        <div class="course-features">
+                            <div class="feature-item">✓ <span data-i18n="courses.course2.feat1">Portfolio
+                                    yaratish</span></div>
+                            <div class="feature-item">✓ <span data-i18n="courses.course2.feat2">Top brands bilan
+                                    ish</span></div>
+                            <div class="feature-item">✓ Design system</div>
+                        </div>
+                        <div class="course-footer">
+                            <div class="course-price">
+                                <span class="price-old">$1500</span>
+                                <span class="price-new">$1200</span>
+                            </div>
+                            <button class="btn-premium" data-course="design" data-i18n="courses.enrollBtn">Yozilish
+                                →</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="course-card premium-card" data-category="development">
+                    <div class="course-badge">💎 PREMIUM</div>
+                    <div class="course-image">
+                        <div class="course-overlay"></div>
+                        <span class="course-emoji">📱</span>
+                    </div>
+                    <div class="course-content">
+                        <div class="course-meta">
+                            <span class="course-level">Elite</span>
+                            <span class="course-duration">7 <span data-i18n="courses.months">oy</span></span>
+                        </div>
+                        <h3>Mobile App Development</h3>
+                        <p data-i18n="courses.course3.desc">React Native va Flutter bilan iOS va Android uchun ilovalar
+                            yarating.</p>
+                        <div class="course-features">
+                            <div class="feature-item">✓ Cross-platform</div>
+                            <div class="feature-item">✓ App Store publish</div>
+                            <div class="feature-item">✓ Monetization</div>
+                        </div>
+                        <div class="course-footer">
+                            <div class="course-price">
+                                <span class="price-old">$1800</span>
+                                <span class="price-new">$1400</span>
+                            </div>
+                            <button class="btn-premium" data-course="mobile" data-i18n="courses.enrollBtn">Yozilish
+                                →</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="course-card premium-card" data-category="business">
+                    <div class="course-badge">🚀 TREND</div>
+                    <div class="course-image">
+                        <div class="course-overlay"></div>
+                        <span class="course-emoji">🤖</span>
+                    </div>
+                    <div class="course-content">
+                        <div class="course-meta">
+                            <span class="course-level">Elite</span>
+                            <span class="course-duration">5 <span data-i18n="courses.months">oy</span></span>
+                        </div>
+                        <h3>AI & Machine Learning</h3>
+                        <p data-i18n="courses.course4.desc">Python, TensorFlow va AI texnologiyalari bilan kelajak
+                            kasbini egallang.</p>
+                        <div class="course-features">
+                            <div class="feature-item">✓ Neural networks</div>
+                            <div class="feature-item">✓ Deep learning</div>
+                            <div class="feature-item">✓ AI projects</div>
+                        </div>
+                        <div class="course-footer">
+                            <div class="course-price">
+                                <span class="price-old">$2500</span>
+                                <span class="price-new">$2000</span>
+                            </div>
+                            <button class="btn-premium" data-course="ai" data-i18n="courses.enrollBtn">Yozilish
+                                →</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Mentors Section -->
+    <section class="mentors-section" id="mentors">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label" data-i18n="mentors.label">BIZNING JAMOA</span>
+                <h2 class="section-title"><span data-i18n="mentors.title1">Elite</span> <span class="gradient-text"
+                        data-i18n="mentors.title2">Mentorlar</span></h2>
+                <p class="section-desc" data-i18n="mentors.desc">Dunyo darajasidagi mutaxassislar sizga o'rgatadi</p>
+            </div>
+
+            <div class="mentors-grid">
+                <div class="mentor-card card-animate">
+                    <div class="mentor-image">
+                        <div class="mentor-photo">👨‍💼</div>
+                        <div class="mentor-badge" data-i18n="mentors.topMentor">Top Mentor</div>
+                    </div>
+                    <div class="mentor-info">
+                        <h3>Alisher Karimov</h3>
+                        <p class="mentor-role">Senior Full Stack Developer</p>
+                        <div class="mentor-stats">
+                            <div class="stat">
+                                <span class="stat-value">10+</span>
+                                <span class="stat-label" data-i18n="mentors.experience">yil tajriba</span>
+                            </div>
+                            <div class="stat">
+                                <span class="stat-value">500+</span>
+                                <span class="stat-label" data-i18n="mentors.students">o'quvchi</span>
+                            </div>
+                        </div>
+                        <div class="mentor-skills">
+                            <span class="skill-tag">React</span>
+                            <span class="skill-tag">Node.js</span>
+                            <span class="skill-tag">Python</span>
+                        </div>
+                        <button class="btn-outline" data-mentor="alisher" data-i18n="mentors.profileBtn">Profil
+                            →</button>
+                    </div>
+                </div>
+
+                <div class="mentor-card card-animate">
+                    <div class="mentor-image">
+                        <div class="mentor-photo">👩‍💼</div>
+                        <div class="mentor-badge" data-i18n="mentors.topMentor">Top Mentor</div>
+                    </div>
+                    <div class="mentor-info">
+                        <h3>Dilnoza Rahimova</h3>
+                        <p class="mentor-role">Lead UX/UI Designer</p>
+                        <div class="mentor-stats">
+                            <div class="stat">
+                                <span class="stat-value">8+</span>
+                                <span class="stat-label" data-i18n="mentors.experience">yil tajriba</span>
+                            </div>
+                            <div class="stat">
+                                <span class="stat-value">400+</span>
+                                <span class="stat-label" data-i18n="mentors.students">o'quvchi</span>
+                            </div>
+                        </div>
+                        <div class="mentor-skills">
+                            <span class="skill-tag">Figma</span>
+                            <span class="skill-tag">Adobe XD</span>
+                            <span class="skill-tag">UI/UX</span>
+                        </div>
+                        <button class="btn-outline" data-mentor="dilnoza" data-i18n="mentors.profileBtn">Profil
+                            →</button>
+                    </div>
+                </div>
+
+                <div class="mentor-card card-animate">
+                    <div class="mentor-image">
+                        <div class="mentor-photo">👨‍💼</div>
+                        <div class="mentor-badge" data-i18n="mentors.topMentor">Top Mentor</div>
+                    </div>
+                    <div class="mentor-info">
+                        <h3>Sardor Ergashev</h3>
+                        <p class="mentor-role">Mobile Development Expert</p>
+                        <div class="mentor-stats">
+                            <div class="stat">
+                                <span class="stat-value">12+</span>
+                                <span class="stat-label" data-i18n="mentors.experience">yil tajriba</span>
+                            </div>
+                            <div class="stat">
+                                <span class="stat-value">600+</span>
+                                <span class="stat-label" data-i18n="mentors.students">o'quvchi</span>
+                            </div>
+                        </div>
+                        <div class="mentor-skills">
+                            <span class="skill-tag">React Native</span>
+                            <span class="skill-tag">Flutter</span>
+                            <span class="skill-tag">Swift</span>
+                        </div>
+                        <button class="btn-outline" data-mentor="sardor" data-i18n="mentors.profileBtn">Profil
+                            →</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section class="pricing-section" id="pricing">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label" data-i18n="pricing.label">NARXLAR</span>
+                <h2 class="section-title"><span data-i18n="pricing.title1">O'zingizga Mos</span> <span
+                        class="gradient-text" data-i18n="pricing.title2">Rejani Tanlang</span></h2>
+                <p class="section-desc" data-i18n="pricing.desc">Har qanday budjet uchun flexible to'lov rejalari</p>
+            </div>
+
+            <div class="pricing-grid">
+                <div class="pricing-card">
+                    <div class="pricing-header">
+                        <h3>Starter</h3>
+                        <p data-i18n="pricing.plan1.desc">Boshlang'ich darajadagilar uchun</p>
+                    </div>
+                    <div class="pricing-price">
+                        <span class="price-currency">$</span>
+                        <span class="price-amount">500</span>
+                        <span class="price-period" data-i18n="pricing.month">/oy</span>
+                    </div>
+                    <ul class="pricing-features">
+                        <li>✓ <span data-i18n="pricing.plan1.feat1">1 ta kurs</span></li>
+                        <li>✓ <span data-i18n="pricing.plan1.feat2">Guruh darslari</span></li>
+                        <li>✓ <span data-i18n="pricing.plan1.feat3">Videodarslar</span></li>
+                        <li>✓ Email support</li>
+                        <li class="disabled">✗ <span data-i18n="pricing.plan1.feat5">Shaxsiy mentor</span></li>
+                        <li class="disabled">✗ <span data-i18n="pricing.plan1.feat6">Real loyihalar</span></li>
+                    </ul>
+                    <button class="btn-outline" data-plan="starter" data-i18n="pricing.selectBtn">Tanlash</button>
+                </div>
+
+                <div class="pricing-card featured">
+                    <div class="popular-badge">🔥 <span data-i18n="pricing.plan2.popular">ENG MASHHUR</span></div>
+                    <div class="pricing-header">
+                        <h3>Premium</h3>
+                        <p data-i18n="pricing.plan2.desc">Professional rivojlanish uchun</p>
+                    </div>
+                    <div class="pricing-price">
+                        <span class="price-currency">$</span>
+                        <span class="price-amount">1200</span>
+                        <span class="price-period" data-i18n="pricing.month">/oy</span>
+                    </div>
+                    <ul class="pricing-features">
+                        <li>✓ <span data-i18n="pricing.plan2.feat1">3 ta kurs</span></li>
+                        <li>✓ <span data-i18n="pricing.plan2.feat2">Shaxsiy mentor</span></li>
+                        <li>✓ <span data-i18n="pricing.plan2.feat3">Real loyihalar</span></li>
+                        <li>✓ 24/7 support</li>
+                        <li>✓ <span data-i18n="pricing.plan2.feat5">Portfolio yaratish</span></li>
+                        <li>✓ <span data-i18n="pricing.plan2.feat6">Sertifikat</span></li>
+                    </ul>
+                    <button class="btn-premium" data-plan="premium" data-i18n="pricing.selectBtn">Tanlash</button>
+                </div>
+
+                <div class="pricing-card">
+                    <div class="pricing-header">
+                        <h3>Enterprise</h3>
+                        <p data-i18n="pricing.plan3.desc">Katta jamoalar uchun</p>
+                    </div>
+                    <div class="pricing-price">
+                        <span class="price-currency">$</span>
+                        <span class="price-amount">2500</span>
+                        <span class="price-period" data-i18n="pricing.month">/oy</span>
+                    </div>
+                    <ul class="pricing-features">
+                        <li>✓ <span data-i18n="pricing.plan3.feat1">Cheksiz kurslar</span></li>
+                        <li>✓ <span data-i18n="pricing.plan3.feat2">Maxsus mentorlar</span></li>
+                        <li>✓ <span data-i18n="pricing.plan3.feat3">Kompaniya loyihalari</span></li>
+                        <li>✓ VIP support</li>
+                        <li>✓ <span data-i18n="pricing.plan3.feat5">Karyera coaching</span></li>
+                        <li>✓ <span data-i18n="pricing.plan3.feat6">Ishga joylashish kafolati</span></li>
+                    </ul>
+                    <button class="btn-outline" data-plan="enterprise" data-i18n="pricing.contactBtn">Aloqa</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-content">
+                <h2 data-i18n="cta.title">Kelajakni Bugun Boshlang</h2>
+                <p data-i18n="cta.desc">Premium IT Academy bilan professional IT mutaxassis bo'ling</p>
+                <button class="btn-premium btn-large" id="ctaBtn">
+                    <span data-i18n="cta.btn">Bepul Konsultatsiya</span>
+                    <span>→</span>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="premium-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <div class="footer-logo">
+                        <div class="logo-icon">
+                            <span class="icon-ring"></span>
+                            <span class="icon-text">👑</span>
+                        </div>
+                        <div class="logo-text">
+                            <span class="logo-main">PREMIUM</span>
+                            <span class="logo-sub">IT Academy</span>
+                        </div>
+                    </div>
+                    <p data-i18n="footer.tagline">Elite ta'lim platformasi. Professional karyera uchun eng yaxshi
+                        tanlov.</p>
+                    <div class="social-links">
+                        <a href="#" class="social-link">📘</a>
+                        <a href="#" class="social-link">📷</a>
+                        <a href="#" class="social-link">💼</a>
+                        <a href="#" class="social-link">📹</a>
+                    </div>
+                </div>
+
+                <div class="footer-col">
+                    <h4 data-i18n="footer.courses.title">Kurslar</h4>
+                    <ul>
+                        <li><a href="#">Full Stack</a></li>
+                        <li><a href="#">UX/UI Design</a></li>
+                        <li><a href="#">Mobile Development</a></li>
+                        <li><a href="#">AI & ML</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4 data-i18n="footer.company.title">Kompaniya</h4>
+                    <ul>
+                        <li><a href="#" data-i18n="footer.company.about">Biz haqimizda</a></li>
+                        <li><a href="#" data-i18n="footer.company.mentors">Mentorlar</a></li>
+                        <li><a href="#" data-i18n="footer.company.career">Karyera</a></li>
+                        <li><a href="#" data-i18n="footer.company.blog">Blog</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4 data-i18n="footer.contact.title">Bog'lanish</h4>
+                    <ul>
+                        <li>📧 premium@itacademy.uz</li>
+                        <li>📱 +998 99 999 99 99</li>
+                        <li>📍 <span data-i18n="footer.contact.address">Toshkent, O'zbekiston</span></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p data-i18n="footer.copyright">© 2024 Premium IT Academy. Barcha huquqlar himoyalangan.</p>
+                <div class="footer-links">
+                    <a href="#" data-i18n="footer.privacy">Maxfiylik siyosati</a>
+                    <a href="#" data-i18n="footer.terms">Foydalanish shartlari</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Modal -->
+    <div class="modal" id="modal" aria-hidden="true" role="dialog" aria-modal="true">
+        <div class="modal-overlay"></div>
+        <div class="modal-content">
+            <button class="modal-close" id="modalClose" aria-label="Close">✕</button>
+            <div class="modal-body">
+                <h2 id="modalTitle">Modal Title</h2>
+                <p id="modalText">Modal content goes here</p>
+                <button class="btn-premium" id="modalBtn" data-i18n="modal.submitBtn">Yuborish</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
